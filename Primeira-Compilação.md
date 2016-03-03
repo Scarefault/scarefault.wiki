@@ -6,7 +6,7 @@ Entre no ambiente preparado para o *Scarefault* pelo Vagrant.
 
 ## Executando Passo a Passo
 - No terminal, execute: `$ make parse.cc`.
-- No terminal, execute:`$make lex.cc`.
+- No terminal, execute:`$ make lex.cc`.
 - Faça as seguinte alterações no arquivo `Scanner.h`:
 ```c++
 #include "../parser/Parserbase.h"
@@ -21,7 +21,7 @@ private
 [...]
 Parser::STYPE__* d_val;
 
-inline void Scanner::setSval(Parser::STYPE__ * d_val__)
+inline void Scanner::setSval(Parser::STYPE__* d_val__)
 {
   d_val = d_val__;
 }
@@ -40,7 +40,7 @@ explicit Parser(std::istream &in = std::cin, std::ostream &out = std::cout)
 ```
 - Faça as seguinte alterações no arquivo `Parser.ih`:
 ```c++
-Parser:Parser(std::istream &in = std::cin, std::ostream &out = std::cout)
+Parser::Parser(std::istream &in, std::ostream &out)
 {
   d_scanner.setSval(&d_val__);
 }
