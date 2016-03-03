@@ -38,7 +38,7 @@ Generator::TestGenerator test_generator;
 public:
 explicit Parser(std::istream &in = std::cin, std::ostream &out = std::cout)
 ```
-- Faça as seguinte alterações no arquivo `arser.ih`:
+- Faça as seguinte alterações no arquivo `Parser.ih`:
 ```c++
 Parser:Parser(std::istream &in = std::cin, std::ostream &out = std::cout)
 {
