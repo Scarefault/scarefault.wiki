@@ -1,5 +1,17 @@
 # Primeira Compilação do *Scarefault*
-Após preparar todo o ambiente para o *Scarefault* é necessário executá-lo pela primeira vez.
+Após preparar todo o ambiente para o *Scarefault* é necessário executá-lo pela primeira vez. Há duas formas de fazê-lo: um modo automático e um modo manual.
+
+## Modo Automático
+Seguem as instruções para o modo automático.
+
+### Entrando no Ambiente
+Após entrar no ambiente criado pelo Vagrant, acesse a pasta `/vagrant`. Para isso execute o comando `$ cd /vagrant`.
+
+### Usando o *Makefile*
+Execute o comando `$ make`. Pronto! Um *script* será executado e compilará adequadamente o programa.
+
+## Modo Manual
+Seguem as instruções para o modo manual.
 
 ## Ambiente
 Entre no ambiente preparado para o *Scarefault* pelo Vagrant.
