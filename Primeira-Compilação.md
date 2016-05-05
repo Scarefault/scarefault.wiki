@@ -57,4 +57,4 @@ Parser::Parser(std::istream &in, std::ostream &out)
   d_scanner.setSval(&d_val__);
 }
 ```
-- No terminal, execute: `make scarefault.out`.
+- No terminal, execute: `make scarefault`.
