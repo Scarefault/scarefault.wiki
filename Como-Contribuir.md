@@ -31,7 +31,7 @@ Após o *download*, clique com o botão direito sobre o pacote e abra-o com a Ce
 # Iniciando Ambiente de Desenvolvimento
 Com as dependências instaladas basta seguir os seguintes passos:
 
-1. Clone o repositório: `$ git clone git@gitlab.com:ThaianeBraga/scarefault.git`.
+1. Clone o repositório: `$ git clone git@github.com:Scarefault/scarefault.git`.
 2. Abra o terminal e rode o comando abaixo: `$ vagrant up`
 3. Espere as dependências serem instaladas.
 4. Execute o comando `$ vagrant ssh`.
