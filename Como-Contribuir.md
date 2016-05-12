@@ -1,7 +1,7 @@
 # Primeiros Passos
 Para dar início ao desenvolvimento do *framework* deve-se seguir os passos que se seguem:
 
-1. Ler o Guia de Estilo (*Stylesheet*) utilizado pela equipe do projeto.
+1. Ler o [Guia de Estilo][stylesheet] (*Stylesheet*) utilizado pela equipe do projeto.
 
 
 # Preparação do Ambiente de Desenvolvimento
@@ -58,3 +58,4 @@ Execute o comando `$ vagrant halt`. Assim você desliga a máquina virtual.
 
 [virtualbox-site]:https://www.virtualbox.org
 [vagrant-site]:www.vagrantup.com/downloads.html
+[stylesheet]: https://github.com/Scarefault/scarefault/wiki/Guia-de-Estilo
